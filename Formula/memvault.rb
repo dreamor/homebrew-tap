@@ -5,10 +5,10 @@ class Memvault < Formula
   # China mirror, which serves it at multi-MB/s where the same archive from
   # github.com crawls. npmjs.org serves byte-identical bytes, so it is a
   # checksum-compatible fallback.
-  url "https://registry.npmmirror.com/@dreamor/memvault-bin/-/memvault-bin-0.8.0.tgz"
-  mirror "https://registry.npmjs.org/@dreamor/memvault-bin/-/memvault-bin-0.8.0.tgz"
-  sha256 "291d8dd629e01c601c74593a4d40500b9875da92f4ef9e5cb626b0b27bead4f2"
-  version "0.8.0"
+  url "https://registry.npmmirror.com/@dreamor/memvault-bin/-/memvault-bin-0.8.1.tgz"
+  mirror "https://registry.npmjs.org/@dreamor/memvault-bin/-/memvault-bin-0.8.1.tgz"
+  sha256 "20b4f31f649835508c489c1af3406c900692cd60fd5d744be9234bcc3dceac27"
+  version "0.8.1"
   license "MIT"
 
   # Intel Macs are not shipped as prebuilt binaries (no x86_64-apple-darwin
